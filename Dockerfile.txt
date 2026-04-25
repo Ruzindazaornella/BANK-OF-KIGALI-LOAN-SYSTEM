@@ -1,0 +1,4 @@
+FROM openjdk:17-jdk-slim
+WORKDIR /app
+COPY ["out/artifacts/BANK-OF-KIGALI-LOAN-SYSTEM_jar/BANK OF KIGALI LOAN SYSTEM.jar", "app.jar"]
+CMD ["java", "-jar", "app.jar"]
